@@ -1,0 +1,14 @@
+{
+  "name": "tttbot",
+  "version": "1.0.0",
+  "description": "Tic-Tac-Toe AI Agent App for playing for Self.",
+  "license": "ISC",
+  "author": "dkireeti",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build":"cd ./client && npm run build",
+    "start": "uv sync && uv run python main.py",
+    "dev": "uv sync && uv run python main.py"
+  }
+}

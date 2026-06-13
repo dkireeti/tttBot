@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "es2020",
+    "jsx": "react",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "outDir": "./static/js",
+    "rootDir": "./src",
+    "module": "ESNext",           // Change this
+    "moduleResolution": "bundler" // Replace "node" with "bundler"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

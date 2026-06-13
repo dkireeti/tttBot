@@ -1,0 +1,22 @@
+{
+  "name": "client",
+  "version": "1.0.0",
+  "description": "TicTacToe AI Agent React Client Module",
+  "license": "ISC",
+  "author": "dkireeti",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "build-css":"cp -r src/**/*.css static/"
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  },
+  "devDependencies": {
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3"
+  }
+}
